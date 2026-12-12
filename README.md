@@ -77,14 +77,14 @@ graph LR
     OUT_N ==>|GND| VIN_N
 
     %% MT3608 to Speed Regulator
-    VOUT_P ==>|12V Positive| FAN
-    VOUT_P ==>|End 1 (12V)| POT
-    VOUT_N ==>|GND| POT
-    VOUT_N ==>|GND (Emitter Pin 1)| BD
+    VOUT_P ==>|"12V Positive"| FAN
+    VOUT_P ==>|"End 1 - 12V"| POT
+    VOUT_N ==>|"GND"| POT
+    VOUT_N ==>|"GND - Emitter Pin 1"| BD
 
     %% Internal Regulator Connections
-    POT --->|Center Pin (Wiper)| BD
-    FAN ==>|Return - Black Wire| BD
+    POT --->|"Center Pin - Wiper"| BD
+    FAN ==>|"Return - Black Wire"| BD
 ```
 
 > [!IMPORTANT]

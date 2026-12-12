@@ -77,14 +77,14 @@ graph LR
     OUT_N ==>|GND| VIN_N
 
     %% MT3608 para Regulador de Rotação
-    VOUT_P ==>|12V Positivo| FAN
-    VOUT_P ==>|Extremo 1 (12V)| POT
-    VOUT_N ==>|GND| POT
-    VOUT_N ==>|GND (Emissor Pino 1)| BD
+    VOUT_P ==>|"12V Positivo"| FAN
+    VOUT_P ==>|"Extremo 1 - 12V"| POT
+    VOUT_N ==>|"GND"| POT
+    VOUT_N ==>|"GND - Emissor Pino 1"| BD
 
     %% Conexões Internas do Regulador
-    POT --->|Pino Central (Cursor)| BD
-    FAN ==>|Retorno - Fio Preto| BD
+    POT --->|"Pino Central - Cursor"| BD
+    FAN ==>|"Retorno - Fio Preto"| BD
 ```
 
 > [!IMPORTANT]
